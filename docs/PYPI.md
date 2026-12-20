@@ -5,7 +5,7 @@ Agent Receipts is ready for PyPI trusted publishing. No API token should be stor
 One-time setup by the project owner:
 
 1. Create or sign in to the PyPI account.
-2. Add a pending trusted publisher for project `agent-receipts`, owner `ericknas85`, repository `agent-receipts`, workflow `publish.yml`, environment `pypi`.
+2. Add a pending trusted publisher for project `show-receipts`, owner `ericknas85`, repository `agent-receipts`, workflow `publish.yml`, environment `pypi`.
 3. Create the GitHub environment named `pypi`.
 4. Publish a GitHub release. The workflow builds the package and publishes through OpenID Connect.
 
