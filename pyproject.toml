@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-receipts"
+version = "1.0.0"
+description = "Your agent said done. Show receipts. A local proof gate for AI agent completion claims."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Erick Nascimento"}]
+keywords = ["ai-agents", "claude-code", "codex", "cursor", "antigravity", "verification", "hooks"]
+dependencies = []
+
+[project.scripts]
+agent-receipts = "agent_receipts.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
