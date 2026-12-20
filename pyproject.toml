@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "show-receipts"
-version = "1.0.0"
+version = "1.0.1"
 description = "Your agent said done. Show receipts. A local proof gate for AI agent completion claims."
 readme = "README.md"
 requires-python = ">=3.9"
