@@ -1,0 +1,10 @@
+{
+  "agent-receipts": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "agent-receipts hook-stop --agent antigravity"
+      }
+    ]
+  }
+}
