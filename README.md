@@ -31,7 +31,7 @@ Zero runtime dependencies. Local first. No account, no telemetry, no model in th
 From the project you want to protect:
 
 ```bash
-pipx install agent-receipts
+pipx install show-receipts
 agent-receipts init
 agent-receipts verify
 agent-receipts check
