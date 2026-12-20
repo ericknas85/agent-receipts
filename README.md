@@ -37,7 +37,7 @@ agent-receipts verify
 agent-receipts check
 ```
 
-No package index yet? Install directly from GitHub:
+Prefer the source? Install directly from GitHub:
 
 ```bash
 pipx install git+https://github.com/ericknas85/agent-receipts.git

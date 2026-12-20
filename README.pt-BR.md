@@ -26,7 +26,7 @@ Zero dependências de execução. Local primeiro. Sem conta, sem telemetria e se
 No projeto que você quer proteger:
 
 ```bash
-pipx install git+https://github.com/ericknas85/agent-receipts.git
+pipx install show-receipts
 agent-receipts init
 agent-receipts verify
 agent-receipts check
